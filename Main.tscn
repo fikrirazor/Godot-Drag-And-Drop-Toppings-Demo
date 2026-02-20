@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://c2yab3131bkak"]
+
+[ext_resource type="Script" uid="uid://dqn6i45cewbhg" path="res://Main.gd" id="1_rqf47"]
+[ext_resource type="Texture2D" uid="uid://dblwbsnk0i6cv" path="res://icon.svg" id="2_22vkx"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x3m7a"]
+size = Vector2(531.0015, 514)
+
+[node name="Main" type="Node2D" unique_id=1035699524]
+script = ExtResource("1_rqf47")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1443711334]
+clip_children = 2
+position = Vector2(598, 348)
+scale = Vector2(4.13281, 3.96094)
+texture = ExtResource("2_22vkx")
+
+[node name="Area2D" type="Area2D" parent="Sprite2D" unique_id=1264995442]
+position = Vector2(-144.696, -87.8579)
+scale = Vector2(0.241966, 0.252465)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Sprite2D/Area2D" unique_id=1750217385]
+position = Vector2(597.5008, 345.00006)
+shape = SubResource("RectangleShape2D_x3m7a")
+
+[node name="nodes" type="Node" parent="Sprite2D/Area2D" unique_id=886798256]
+
+[node name="drag_timer" type="Timer" parent="." unique_id=1694647877]
+wait_time = 0.07
+
+[connection signal="input_event" from="Sprite2D/Area2D" to="." method="_on_area_2d_input_event"]
+[connection signal="timeout" from="drag_timer" to="." method="_on_drag_timer_timeout"]

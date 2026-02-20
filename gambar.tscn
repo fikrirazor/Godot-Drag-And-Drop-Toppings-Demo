@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=3 uid="uid://byetrnbvobo3q"]
+
+[ext_resource type="Texture2D" uid="uid://dny8d0ehfhhv4" path="res://brushkeju.png" id="1_npyvw"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_w5poe"]
+size = Vector2(31, 27)
+
+[node name="gambar" type="Sprite2D"]
+clip_children = 2
+z_as_relative = false
+position = Vector2(-3.5, 3.04841)
+scale = Vector2(0.842424, 0.733727)
+texture = ExtResource("1_npyvw")
+region_filter_clip_enabled = true
+
+[node name="gambar" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="gambar"]
+position = Vector2(0, -1)
+shape = SubResource("RectangleShape2D_w5poe")
