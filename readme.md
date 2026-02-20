@@ -23,5 +23,3 @@ A simple Godot 4 project that demonstrates drag-and-drop functionality for creat
 ## Customization
 
 You can modify the rotation range in the `_on_area_2d_input_event` function to change how much the toppings rotate.
-
-

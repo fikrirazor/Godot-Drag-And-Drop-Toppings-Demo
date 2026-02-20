@@ -14,7 +14,7 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 
 [application]
 
-config/name="Demo Light Drag And Drop"
+config/name="Drag and Drop Toppings Demo"
 run/main_scene="uid://c2yab3131bkak"
 config/features=PackedStringArray("4.6", "GL Compatibility")
 config/icon="res://icon.svg"
