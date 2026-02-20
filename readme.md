@@ -20,6 +20,9 @@ A simple Godot 4 project that demonstrates drag-and-drop functionality for creat
 2. Click and drag your mouse across the screen
 3. Watch as toppings appear along your drag path with random rotations
 
+
+[!Godot Drag And Drop Toppings]](https://youtu.be/FkX7bjWAb58)
+
 ## Customization
 
 You can modify the rotation range in the `_on_area_2d_input_event` function to change how much the toppings rotate.
